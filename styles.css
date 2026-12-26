@@ -462,6 +462,7 @@ h3 {
 .field { display: flex; flex-direction: column; gap: 6px; }
 .field-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
 .field + .field, .field-row + .field, .field + .field-row, .field-row + .field-row { margin-top: 12px; }
+.field-row .field + .field { margin-top: 0; }
 .book-form .field-row + .field-row { margin-top: 12px; }
 .field__label {
   padding-left: 2px;
